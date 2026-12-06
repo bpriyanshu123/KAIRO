@@ -21,6 +21,17 @@ make everyday phone interactions more natural through voice.
 It combines wake-word activation, Gemini-powered conversations,
 phone actions, reminders and a local file vault.
 
+<h2 align="center">Explore Kairo</h2>
+
+<p align="center">
+  Voice dashboard · Voice controls · Personal file vault
+</p>
+
+<p align="center">
+  <img src="./kairo-dashboard.jpg" width="240" alt="Kairo dashboard">
+  <img src="./kairo-voice.jpg" width="240" alt="Kairo voice controls">
+  <img src="./kairo-vault.jpg" width="240" alt="Kairo personal file vault">
+</p>
 ## Features
 
 - **Voice activation** — start a conversation with “Hey Kairo”.
